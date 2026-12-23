@@ -1,0 +1,6 @@
+# local working files
+source/
+
+__pycache__/
+.DS_Store
+*.swp
